@@ -1,0 +1,19 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.20;
+
+contract simpleStorage{
+
+    // A) store a number on-chain
+    uint public storedNumber;
+
+    // B) function to update the number
+    function setNumber (uint _number) public {
+        storedNumber = _number;
+    }
+
+    // function to retrieve the number
+    function getNumber() public view returns (uint) {
+        return storedNumber;
+    }
+
+}
